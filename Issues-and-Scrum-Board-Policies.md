@@ -3,3 +3,4 @@
 * Discussion relating to idea is put into To-Do on Scrum Board
 * If approved by the team, move idea to In Progress on Scrum Board
 * If not approved by the team, archive idea from Scrum Board
+* Assign idea if it is moved to In Progress on Scrum Board
