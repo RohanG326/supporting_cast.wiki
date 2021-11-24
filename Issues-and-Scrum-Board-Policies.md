@@ -5,3 +5,4 @@
 * If not approved by the team, archive idea from Scrum Board and close issue
 * Assign idea if it is moved to In Progress on Scrum Board
 * Assign issue that is corresponding to the idea
+* Once idea is implemented, have implementation reviewed by team and subsequently either move issue to Completed or remain In Progress based on team discussion
