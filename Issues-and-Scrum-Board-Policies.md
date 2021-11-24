@@ -2,5 +2,6 @@
 * An issue is to be created prior to discussing the idea
 * Discussion relating to idea is put into To-Do on Scrum Board
 * If approved by the team, move idea to In Progress on Scrum Board
-* If not approved by the team, archive idea from Scrum Board
+* If not approved by the team, archive idea from Scrum Board and close issue
 * Assign idea if it is moved to In Progress on Scrum Board
+* Assign issue that is corresponding to the idea
