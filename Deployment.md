@@ -1,0 +1,1 @@
+Using Rasberry Pi, with an update frequency once every week, Downloading vnc viewer to access raspberry pi from home
