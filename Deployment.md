@@ -12,3 +12,11 @@ Backups in order
 -Divya
 
 - check deployed site afterwards to make sure everything is working
+
+
+
+Update procedures
+-log onto pi with vnc viewer
+-go on terminal and input command gitpull
+-in terminal use command sudo systemctl restart nginx
+-check website to make sure its working
