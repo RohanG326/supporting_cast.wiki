@@ -16,6 +16,7 @@ Backups in order
 
 
 Update procedures
+
 -log onto pi with vnc viewer
 -go on terminal and input command gitpull
 -in terminal use command sudo systemctl restart nginx
