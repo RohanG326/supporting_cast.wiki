@@ -9,8 +9,7 @@ Contributing Guidelines Policy Document
 - For very large features, we will fork the code and send a pull request when the full feature is ready.
 - This trimester, everyone will communicate a lot to figure out what each person is working on and the vision we want to go with each feature, so we avoid issues when merging and committing.
 
-Branch Requests:
-</br>
+Branch Requests:  
 Steps:
 1. Select Current Branch and create a new branch
 2. Create the name of your new branch
