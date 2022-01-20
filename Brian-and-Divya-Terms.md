@@ -3,37 +3,37 @@ Term | Definition | Visual/Code
 Binary/Hexadecimal | Two numbers, 0 and 1, are used in the binary/base 2 number system. Because computers only employ zeros and ones to store data and do computations, they function in binary. It can represent Boolean values such as True and False when used alone, but when binary numbers are mixed, they may help with complicated tasks. Binary data is converted into the data you need to deal with, such as numbers and text, by computers. A base-16 number system is referred to as hexadecimal. That is, it defines a numbering system in which the first 16 numbers (including 0) are used as base units before adding a new location for the following number. The hexadecimal integers are 0-9, and the letters A-F are used after that. Because it uses fewer digits than binary, it is commonly used to represent digital data. |  
 Bit | In a computer, a bit is the smallest unit of data. A bit has only one binary value: 0 or 1. |
 Nibble | A nibble is 4 bits or half of a byte. It is more than a single bit however, it is less than an entire byte |
-Byte | A byte is unit of digital information that contains 8 bits which are grouped together. Although computers process all data in bits, they prefer to do it in byte-sized chunks. Contextually, a byte can represent several forms of data. It might stand for a number, a letter, or a software command. |
-Data | The data refers to the information that a computer stores.Text, photos, audio, and other various types of data may be used to store this information. | 
+Byte | A byte is a unit of digital information that contains 8 bits that are grouped together. Although computers process all data in bits, they prefer to do it in byte-sized chunks. Contextually, a byte can represent several forms of data. It might stand for a number, a letter, or a software command. |
+Data | The data refers to the information that a computer stores. Text, photos, audio, and other various types of data may be used to store this information. | 
 Data Abstraction | The reduction of a large amount of data to a simpler representation of the whole is known as data abstraction. Data abstraction is the process of describing a set of data in a generic form in order to make it easier to understand. You may then deal with that version rather than the actual data. It cleans up your code and makes it easier to understand. It also allows you to simply modify the data. You may make programs that are easier to construct and maintain by employing data abstraction. |
-Lossless/Lossy Compression | Lossy compression compresses a file by deleting specified data, especially redundant data, irreversibly. When the file is uncompressed, just a small percentage of the original data persists. Because a little amount of data loss is imperceptible by most viewers, lossy compression is often used for audio and video. When a file is compressed with lossless compression, every bit of data that was initially in the file is preserved once it is decompress. All of the data has been fully recovered. |
-Metadata | Metadata is information that describes other information. Metadata is a type of data that encapsulates valuable data about it, making it simpler to discover and operate with particular cases of data. It contains description of an item, such as picture quality and dimensions. | 
+Lossless/Lossy Compression | Lossy compression compresses a file by deleting specified data, especially redundant data, irreversibly. When the file is uncompressed, just a small percentage of the original data persists. Because a little amount of data loss is imperceptible by most viewers, lossy compression is often used for audio and video. When a file is compressed with lossless compression, every bit of data that was initially in the file is preserved once it is decompressed. All of the data has been fully recovered. |
+Metadata | Metadata is information that describes other information. Metadata is a type of data that encapsulates valuable data about it, making it simpler to discover and operate with particular cases of data. It contains a description of an item, such as picture quality and dimensions. | 
 Computer Network | Any set of linked computing equipment capable of delivering or receiving data is referred to as a computer network. |
 Parallel/Distributed computing | Parallel computing is the act of dividing problems into smaller, independent, and frequently related sections that may be processed concurrently by several processors communicating through memory space, with the results being merged as part of an overall algorithm. Parallel computing's main purpose is to enhance accessible computing capacity for quicker application processing and issue resolution. |
 Protocol | A network protocol is a set of rules that regulate how data is transmitted between linked devices and define a dynamic behavior of the system.| 
 TCP/IP | TCP ensures that all packets in a data stream are sent and received in the same order as they were originally delivered. It defines techniques for doing error-checking analysis on packet delivery in order to guarantee that no errors or data loss occurred along the route. IP, on the other hand, determines how individual packets of data are packed and labeled for distribution, similar to how the postal service specifies the size, address, and stamping of envelopes and packages.|
 HTTP | The World Wide Online's principal transport protocols for delivering web information. |
-* GET | The word "get" refers to when a server is utilized to receive and to request data. |
-* POST | The word "post" refers to when data has the ability to be sent over a server |
-* Library | A library is a collection of non-volatile resources that a program may utilize repeatedly to construct software in computer science. Because you don't have to manually link procedures to every application that utilizes them, libraries are particularly helpful for storing frequently used functions. The linker looks through libraries for functions that it can't locate anywhere else. Data, documentation, message templates, pre-written code, classes, and values are examples of resources present in libraries. |
-* Dependencies !
-* Import !
-* Web API !
-* REST !
-* FETCH !
-* Async !
-* Request !
-* Response !
-* Blueprints !
-* MVC !
-* Code Sequence !
-* Procedures/Functions !
-* Procedural Abstraction !
-* OOP !
-* Class !
-* Attribute !
-* Method !
-* Object !
-* CRUD !
-* Sort !
-* Search-Linear/Binary !
+GET | The word "get" refers to when a server is utilized to receive and to request data. |
+POST | The word "post" refers to when data has the ability to be sent over a server |
+Library | A library is a collection of non-volatile resources that a program may utilize repeatedly to construct software in computer science. Because you don't have to manually link procedures to every application that utilizes them, libraries are particularly helpful for storing frequently used functions. The linker looks through libraries for functions that it can't locate anywhere else. Data, documentation, message templates, pre-written code, classes, and values are examples of resources present in libraries. |
+Dependencies | Dependencies are pieces of code that are vital for a function to run, another piece of code **depends** on this piece of code to function |
+Import | Import means to bring in things and in this case it will bring in files and other things such as plugins |
+Web API | The web API is used to access data and it is accessed by two applications that communicate with each other. It can be used to deliver information on a website, which is why it is frequently used |
+REST | REST is a type of API that requests and accesses data through the use of HTTP, which stands for Hypertext Transfer Protocol and is a type of protocol to get data. Services that are RESTful will interact with APIs that are RESTful. |
+FETCH | FETCH is another type of API that makes requests to servers through the use of HTTP. |
+Async | Executing a program is not a domino effect that one thing has to finish to move onto the next one, in asynchronous programming, some code can run and does not depend on other code. Multiple things can be executed at the same time. 
+Request | Computers use requests to communicate with other computers to request data. | 
+Response | When a computer receives a request, it responds with data. |
+Blueprints | Blueprints is basically an outline that shows what functions or operations will be executed. |
+MVC | MVC is short for Model View Controller and all of the essential things required in coding combined to build a good program. Model is like the data that is required. The view is the user interface or how the user will interact with the program. The controller is the component that handles the input that is given by the user. |
+Code Sequence | It is operations and functions that are in specific steps. |
+Procedures/Functions | The link between a defined value and a variable is defined by functions. Functions have parameters in addition to input and outputs which allows the function to be guided. A process is a series of commands/guidelines that informs the computer on how to run the program. 
+Procedural Abstraction | Procedural abstraction is the separation of the logical qualities of a function from the specifics of how the procedure's implementation. |
+OOP | OOP is object-oriented programming and uses objects rather than functions which makes it different from other components of computer science. 
+Class | A class is like a blueprint for making an object and is put before an object is created. It can define the variables and the methods that will be needed to be used. |
+Attribute | An attribute is a representation of data from that representation of characteristics of an object which is located inside of the class (blueprint). |
+Method | The method is a function that is inside of a class that belongs to an object which it will have the ability to perform. |
+Object | It is a unit of code apart of object-oriented programming which is a part of the class and makes up the class. 
+CRUD | CRUD stands for create read update and delete. It is used to implement a database system and is also used to interact with them. |
+Sort | Sorting is essential because it organizes elements of a list. |
+Search-Linear/Binary | The linear search goes from one element to the next to find a certain element and continues to do so until it finds the certain element that it was looking for. Binary search starts from the middle to search for a certain element. It continues to look from the middle of the lists until the element is found. The search continues with this process until the middle element is matching with the element that It is looking for. |
