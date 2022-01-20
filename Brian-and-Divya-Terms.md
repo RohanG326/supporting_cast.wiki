@@ -8,14 +8,14 @@ Data | The data refers to the information that a computer stores.Text, photos, a
 Data Abstraction | The reduction of a large amount of data to a simpler representation of the whole is known as data abstraction. Data abstraction is the process of describing a set of data in a generic form in order to make it easier to understand. You may then deal with that version rather than the actual data. It cleans up your code and makes it easier to understand. It also allows you to simply modify the data. You may make programs that are easier to construct and maintain by employing data abstraction. |
 Lossless/Lossy Compression | Lossy compression compresses a file by deleting specified data, especially redundant data, irreversibly. When the file is uncompressed, just a small percentage of the original data persists. Because a little amount of data loss is imperceptible by most viewers, lossy compression is often used for audio and video. When a file is compressed with lossless compression, every bit of data that was initially in the file is preserved once it is decompress. All of the data has been fully recovered. |
 Metadata | Metadata is information that describes other information. Metadata is a type of data that encapsulates valuable data about it, making it simpler to discover and operate with particular cases of data. It contains description of an item, such as picture quality and dimensions. | 
-* Computer Network
-* Parallel/Distributed computing
-* Protocol
-* TCP/IP
-* HTTP
-* GET !
-* POST !
-* Library !
+Computer Network | Any set of linked computing equipment capable of delivering or receiving data is referred to as a computer network. |
+Parallel/Distributed computing | Parallel computing is the act of dividing problems into smaller, independent, and frequently related sections that may be processed concurrently by several processors communicating through memory space, with the results being merged as part of an overall algorithm. Parallel computing's main purpose is to enhance accessible computing capacity for quicker application processing and issue resolution. |
+Protocol | A network protocol is a set of rules that regulate how data is transmitted between linked devices and define a dynamic behavior of the system.| 
+TCP/IP | TCP ensures that all packets in a data stream are sent and received in the same order as they were originally delivered. It defines techniques for doing error-checking analysis on packet delivery in order to guarantee that no errors or data loss occurred along the route. IP, on the other hand, determines how individual packets of data are packed and labeled for distribution, similar to how the postal service specifies the size, address, and stamping of envelopes and packages.|
+HTTP | The World Wide Online's principal transport protocols for delivering web information. |
+* GET | The word "get" refers to when a server is utilized to receive and to request data. |
+* POST | The word "post" refers to when data has the ability to be sent over a server |
+* Library | A library is a collection of non-volatile resources that a program may utilize repeatedly to construct software in computer science. Because you don't have to manually link procedures to every application that utilizes them, libraries are particularly helpful for storing frequently used functions. The linker looks through libraries for functions that it can't locate anywhere else. Data, documentation, message templates, pre-written code, classes, and values are examples of resources present in libraries. |
 * Dependencies !
 * Import !
 * Web API !
