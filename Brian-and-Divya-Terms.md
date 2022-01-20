@@ -22,8 +22,8 @@ Web API | The web API is used to access data and it is accessed by two applicati
 REST | REST is a type of API that requests and accesses data through the use of HTTP, which stands for Hypertext Transfer Protocol and is a type of protocol to get data. Services that are RESTful will interact with APIs that are RESTful. |
 FETCH | FETCH is another type of API that makes requests to servers through the use of HTTP. |
 Async | Executing a program is not a domino effect that one thing has to finish to move onto the next one, in asynchronous programming, some code can run and does not depend on other code. Multiple things can be executed at the same time. 
-Request | Computers use requests to communicate with other computers to request data. | (Request)[https://replit.com/@divyanshisuri/GETPOST#main.py]
-Response | When a computer receives a request, it responds with data. | (Response)[https://replit.com/@divyanshisuri/GETPOST#main.py]
+Request | Computers use requests to communicate with other computers to request data. | [Request](https://replit.com/@divyanshisuri/GETPOST#main.py)
+Response | When a computer receives a request, it responds with data. | [Response](https://replit.com/@divyanshisuri/GETPOST#main.py)
 Blueprints | Blueprints is basically an outline that shows what functions or operations will be executed. |
 MVC | MVC is short for Model View Controller and all of the essential things required in coding combined to build a good program. Model is like the data that is required. The view is the user interface or how the user will interact with the program. The controller is the component that handles the input that is given by the user. |
 Code Sequence | It is operations and functions that are in specific steps. |
