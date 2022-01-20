@@ -1,6 +1,6 @@
 Term | Definition |
 ----------- | ----------- |
-Binary/Hexadecimal, Bit, Nibble, Byte | Binary is a base two counting system that is represented by 1s and 0s. hexadecimal is a base 16 number system. Both are represented in bits. Bits are one unit of information, there are 4 bits in a nibble, and 8 bits in one byte. | 
+Binary/Hexadecimal, Bit, Nibble, Byte | Binary is a base two counting system that is represented by 1s and 0s. hexadecimal is a base 16 number system. Both are represented in bits. Bits are one unit of information, there are 4 bits in a nibble, and 8 bits in one byte.  
 
 Data, Data Abstraction | Data is any information stored. Data can be stored in variables within programs, and can be transferred between networks. Data abstraction is a way of representing data in a way that is readable to humans. It essentially takes the data, and makes it so that it can be understood by humans. For example, when you drive your car, most people don’t understand how every part of the car works, but they are still able to drive the car. In this same way, data abstraction makes it possible for somebody to use code without understanding every part of it. | 
 
