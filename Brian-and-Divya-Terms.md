@@ -18,12 +18,12 @@ POST | The word "post" refers to when data has the ability to be sent over a ser
 Library | A library is a collection of non-volatile resources that a program may utilize repeatedly to construct software in computer science. Because you don't have to manually link procedures to every application that utilizes them, libraries are particularly helpful for storing frequently used functions. The linker looks through libraries for functions that it can't locate anywhere else. Data, documentation, message templates, pre-written code, classes, and values are examples of resources present in libraries. |
 Dependencies | Dependencies are pieces of code that are vital for a function to run, another piece of code **depends** on this piece of code to function |
 Import | Import means to bring in things and in this case it will bring in files and other things such as plugins |
-Web API | The web API is used to access data and it is accessed by two applications that communicate with each other. It can be used to deliver information on a website, which is why it is frequently used |
+Web API | The web API is used to access data and it is accessed by two applications that communicate with each other. It can be used to deliver information on a website, which is why it is frequently used | 
 REST | REST is a type of API that requests and accesses data through the use of HTTP, which stands for Hypertext Transfer Protocol and is a type of protocol to get data. Services that are RESTful will interact with APIs that are RESTful. |
 FETCH | FETCH is another type of API that makes requests to servers through the use of HTTP. |
 Async | Executing a program is not a domino effect that one thing has to finish to move onto the next one, in asynchronous programming, some code can run and does not depend on other code. Multiple things can be executed at the same time. 
-Request | Computers use requests to communicate with other computers to request data. | 
-Response | When a computer receives a request, it responds with data. |
+Request | Computers use requests to communicate with other computers to request data. | (Request)[https://replit.com/@divyanshisuri/GETPOST#main.py]
+Response | When a computer receives a request, it responds with data. | (Response)[https://replit.com/@divyanshisuri/GETPOST#main.py]
 Blueprints | Blueprints is basically an outline that shows what functions or operations will be executed. |
 MVC | MVC is short for Model View Controller and all of the essential things required in coding combined to build a good program. Model is like the data that is required. The view is the user interface or how the user will interact with the program. The controller is the component that handles the input that is given by the user. |
 Code Sequence | It is operations and functions that are in specific steps. |
