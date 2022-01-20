@@ -13,8 +13,8 @@ Parallel/Distributed computing | Parallel computing is the act of dividing probl
 Protocol | A network protocol is a set of rules that regulate how data is transmitted between linked devices and define a dynamic behavior of the system.| 
 TCP/IP | TCP ensures that all packets in a data stream are sent and received in the same order as they were originally delivered. It defines techniques for doing error-checking analysis on packet delivery in order to guarantee that no errors or data loss occurred along the route. IP, on the other hand, determines how individual packets of data are packed and labeled for distribution, similar to how the postal service specifies the size, address, and stamping of envelopes and packages.|
 HTTP | The World Wide Online's principal transport protocols for delivering web information. |
-GET | The word "get" refers to when a server is utilized to receive and to request data. |
-POST | The word "post" refers to when data has the ability to be sent over a server |
+GET | The word "get" refers to when a server is utilized to receive and to request data. | [GET](https://replit.com/@divyanshisuri/GETPOST#main.py)
+POST | The word "post" refers to when data has the ability to be sent over a server | [POST](https://replit.com/@divyanshisuri/GETPOST#main.py)
 Library | A library is a collection of non-volatile resources that a program may utilize repeatedly to construct software in computer science. Because you don't have to manually link procedures to every application that utilizes them, libraries are particularly helpful for storing frequently used functions. The linker looks through libraries for functions that it can't locate anywhere else. Data, documentation, message templates, pre-written code, classes, and values are examples of resources present in libraries. |
 Dependencies | Dependencies are pieces of code that are vital for a function to run, another piece of code **depends** on this piece of code to function |
 Import | Import means to bring in things and in this case it will bring in files and other things such as plugins |
