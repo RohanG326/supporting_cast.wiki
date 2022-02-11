@@ -10,7 +10,7 @@ The user with have to input letters in order to attempt to guess a word or phras
 
 - [x] Use of at least 1 list
 
-A list will be used to store possible words or phrases that could be chosen for a user to guess
+A list will be used to store possible words or phrases that could be chosen for a user to guess. Possibly include an API to generate random words or phrases to avoid a hard-coded list of words and phrases.
 
 - [x] At least 1 procedure
 
