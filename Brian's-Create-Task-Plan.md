@@ -14,7 +14,7 @@ A list will be used to store possible words or phrases that could be chosen for 
 
 - [x] At least 1 procedure
 
-A function will be needed to run the game itself
+A procedure will be needed to determine whether the user's guess is correct or incorrect. The procedure could be named checkGuess. The procedure would check if the user input matches any of the letters of the word or phrase that they are supposed to be guessing. If they guess a letter that does appear in the word or phrase, the procedure would return true and if the letter they guess does not appear in the word or phrase the procedure would return false.
 
 - [x] An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure
 
