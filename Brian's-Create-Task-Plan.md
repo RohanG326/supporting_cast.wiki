@@ -2,9 +2,9 @@ Description:
 
 
 Requirements:
-- [x] takes user input
-- [x] uses a list
-- [x] has a procedure with parameters
-- [x] algorithm within procedure
-- [x] calls to the procedure
-- [x] instructions to use it
+- [x] Instructions for input
+- [x] Use of at least 1 list
+- [x] At least 1 procedure
+- [x] An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure
+- [x] Calls to your student-developed procedure
+- [x] Instructions for output (tactile, audible, visual, or textual) based on input program functionality
