@@ -9,7 +9,21 @@ Requirements:
 The user with have to input letters in order to attempt to guess a word or phrase
 
 - [x] Use of at least 1 list
+
+A list will be used to store possible words or phrases that could be chosen for a user to guess
+
 - [x] At least 1 procedure
+
+A function will be needed to run the game itself
+
 - [x] An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure
+
+Sequencing and selection will be demonstrated through the user making a guess and based on whether or not that guess is correct, either their correct letter will be filled into the word template or the "hangman" will have a limb added to them. Iteration is the loop that allows the user to guess another letter after a previous guess.
+
 - [x] Calls to your student-developed procedure
+
+The procedure will be called when the user starts the game and can be called again if the user chooses to play again.
+
 - [x] Instructions for output (tactile, audible, visual, or textual) based on input program functionality
+
+Output is a combination of the hangman gaining additional limbs, combined with letters being filled into a word or phrase template when the user guesses correct letters.
