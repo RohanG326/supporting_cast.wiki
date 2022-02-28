@@ -1,2 +1,3 @@
-[Video](https://www.loom.com/share/0fc21c7726b5472e9825737f7c61e5ec)
+[Video](https://www.loom.com/share/0fc21c7726b5472e9825737f7c61e5ec)  
+https://apcentral.collegeboard.org/pdf/ap-csp-student-task-directions.pdf
 3a. The overall purpose of this program was to cycle a random question based on how many questions a user wants and then display them on screen with a text box to answer. If you get the questions correct, then it updates your score based on how many you get correct. In the video, 
