@@ -37,4 +37,9 @@ function QNA() {
     <label for="number">How many questions do you want?</label>
     <input id="number" type="number"/>
     <button onclick="QNA()">Submit</button>
+3ciii. The procedure generates a certain number of questions based on user input and displays them on screen, as well as checks each answer that a user puts in, to keep track of score for all the trials. 
+3civ. The procedure first creates a variable called user questions that is an integer based on what a user puts in a text box. Then, it iterates for as long as whatever number is stored in the variable in the beginning. For that for loop, it takes a random object from the array, then stores it in a variable. It then demonstrates a window prompt with the variable being used to call the question, and then a user's response is stored in a variable that is put through a CheckAnswer method from the class above. Then, it is put through an if statement where if you get the right answer, it adds a point and displays a score, otherwise it says incorrect.
+3di. The answer prompt is "What is the capital of Chile?" First call is Santiago. This is the correct answer, and it will add to the score and update it. The second call is Washington D.C. This is the incorrect answer, and it will not give any points, and display incorrect when the iteration is over. 
+3dii. The condition is if guess = answer in the constructor. First call would pass through a boolean and return true. Second call would pass through the boolean and return false. 
+3diii. Result of first call is + 1 score and well done. Result of second call is + 0 and incorrect.
 
