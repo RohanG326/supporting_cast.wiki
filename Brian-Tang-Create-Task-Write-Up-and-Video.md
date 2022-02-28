@@ -1,6 +1,7 @@
 [Video](https://www.loom.com/share/39ac2521c2224812976c08c03384f3f2)
 
 3a.
+
 i. The purpose of this program is to act as a game where a user is meant to guess a random word. The user will guess one letter at a time until they either run out of guesses and lose the game or successfully complete the word and win the game.
 
 ii. The video shows that there are three different difficulty levels for the user to choose from, with each difficulty level having words of varying lengths that correspond to the difficulty level. The video also shows the process of trying to guess a word along with what happens when you guess all the letters of the word successfully or when you run out of guesses.
@@ -8,6 +9,7 @@ ii. The video shows that there are three different difficulty levels for the use
 iii. The input shown in the video are the letters that the user guesses in the game. The outputs shown in the video are the results of either guessing all the letters of a word successfully or running out of guesses.
 
 3b.
+
 i.
 
 <img width="563" alt="Screen Shot 2022-02-27 at 11 48 07 PM" src="https://user-images.githubusercontent.com/89488588/155944409-13037825-0aa5-48eb-b7b6-995b72a62e1a.png">
@@ -23,6 +25,7 @@ iv. The data contained in the lists represents words that the program can random
 v. The selected lists allow you to select a specific random piece of data out of a set of data. Without the use of lists, you could only select a nonrandom item, which defeats the purpose of the hangman game, which is to guess the letters in a random word. This allows us to manage complexity because it makes it easier to access one random piece of data. This way we do not have to hardcode all of the possible words into the program.
 
 3c.
+
 i. 
 
 <img width="904" alt="Screen Shot 2022-02-27 at 11 51 42 PM" src="https://user-images.githubusercontent.com/89488588/155944849-c83d8182-6852-4b74-aa08-2bb6c3c4111c.png">
@@ -36,6 +39,7 @@ iii. The identified procedure, guess, checks whether or not the letter that the 
 iv. The first step of the procedure is to make sure that the input is valid. Nonvalid inputs would be blank inputs, inputs that have already been guessed, and inputs consisting of multiple letters. Then we iterate over the word to mark all instances of the letter. If there are no instances of the letter, increase the wrong guess count. The procedure also adds the guessed letter to the checked letters. Then, the procedure executes the program's next steps of updating the game’s status and display.
 
 3d.
+
 i. The first call is when you click the guess button. This action inputs the user’s guess and allows for the guess to be checked.
 
 The second call is when you start the game on the hard difficulty level. If the user starts the game on the hard difficulty level, the guess function is used to give the user one less life compared to other difficulty levels by automatically guessing something that can’t be a part of the word the user is meant to be guessing.
