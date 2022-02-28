@@ -40,3 +40,17 @@ The data containted in the list represents the different questions that can be a
 ### V. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list
 If I didn't use the list, the program would have been much more different because I would have had to manually display/hard code every question and there would have been much more code that I would have to make. By making a list, we can save a lot of time and code by just using the list and iterating through it. 
 
+## 3c. Capture and paste two program code segments you developed during the administration of this task that contain a student-developed procedure that implements an algorithm used in your program and a call to that procedure
+
+### I. The first program code segment must be a student-developed procedure that:
+### Defines the procedure’s name and return type (if necessary)
+### Contains and uses one or more parameters that have an effect on the functionality of the procedure
+### Implements an algorithm that includes sequencing, selection, and iteration 
+hello
+
+### The second program code segment must show where yourstudent-developed procedure is being called in your program.
+
+hello
+
+
+
