@@ -1,4 +1,4 @@
-[Link Video Indivisual ](https://www.loom.com/share/e0b618ab65b04c99ae80b5d3d56cf17d)
+[Link Video Individual ](https://www.loom.com/share/e0b618ab65b04c99ae80b5d3d56cf17d)
 3a
 
 (i) The hangman game is a great way to keep people from the ages of  6 to 86 engaged in learning new vocabulary words. The focus of this game is on guessing letters in order to figure out a word or phrase. A character gets "hanged" after a specified number of failed guesses. 
