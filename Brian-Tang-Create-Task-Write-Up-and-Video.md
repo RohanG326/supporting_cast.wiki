@@ -11,4 +11,8 @@ iii. The input shown in the video are the letters that the user guesses in the g
 i.
 
 <img width="563" alt="Screen Shot 2022-02-27 at 11 48 07 PM" src="https://user-images.githubusercontent.com/89488588/155944409-13037825-0aa5-48eb-b7b6-995b72a62e1a.png">
+
+ii.
+
+<img width="861" alt="Screen Shot 2022-02-27 at 11 49 56 PM" src="https://user-images.githubusercontent.com/89488588/155944595-61d1ff93-3ce8-474f-98c2-5db7cd7159a1.png">
  
