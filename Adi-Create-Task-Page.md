@@ -15,11 +15,28 @@ When you enter a correct input to the prompt, it will display “correct” and 
 
 ## 3b. Capture and paste two program code segments you developed during the administration of this task that contain a list (or other collection type) being used to manage complexity in your program.
 ### I. The first program code segment must show how data has been stored in the list
+question1 = Trivia("Who won the world series in 1988 ", "Dodgers")
+question2 = Trivia("Who won superbowl 50 ", "Broncos")
+
+questionList = [
+    question1, question2, question3, question4, question5, question6, question7, question8, question9, question10,
+    question11,question12, question13, question14, question15
+]
 
 ### II. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose 
+random_value1 = questionList[rand.randint(0, len(questionList) - 1)]
+
+return render_template("createtask.html", randomvalue=random_value1, score1=score1, display=display)
+
+(On Front End-question being displayed in a h2 tag): {{ randomvalue.question }}
 
 ## THEN PROVIDE A WRITTEN RESPONSE THAT DOES ALL THREE OF THE FOLLOWING
 ### III, Identifies the name of the list being used in this response
+The name of the list is called questionList, as it is a list of questions
+
 ### IV. Describes what the data contained in the list represent in your program
+The data containted in the list represents the different questions that can be asked to the user, in question I, we see question1 and question 2 being created, which each question getting a question, and answer, and then we see the questionList adding all the different questions to itself
+
 ### V. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list
+If I didn't use the list, the program would have been much more different because I would have had to manually display/hard code every question and there would have been much more code that I would have to make. By making a list, we can save a lot of time and code by just using the list and iterating through it. 
 
