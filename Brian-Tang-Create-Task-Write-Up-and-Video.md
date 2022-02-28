@@ -8,4 +8,4 @@ ii. The video shows that there are three different difficulty levels for the use
 iii. The input shown in the video are the letters that the user guesses in the game. The outputs shown in the video are the results of either guessing all the letters of a word successfully or running out of guesses.
 
 3b.
-i.
+i. 
