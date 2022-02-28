@@ -1,3 +1,9 @@
+Runtime One Minute Video: 
+[Video Link](https://www.loom.com/share/7084cd7f4d674e5db8a27630eab9b727)
+
+***
+
+Write Up: 
 # 3
 ## 3a. Provide a written response that does all three of the following
 ### I. Describes the overall purpose of the program
