@@ -46,13 +46,13 @@ If I didn't use the list, the program would have been much more different becaus
 ### Defines the procedure’s name and return type (if necessary)
 ### Contains and uses one or more parameters that have an effect on the functionality of the procedure
 ### Implements an algorithm that includes sequencing, selection, and iteration 
-def createtask():
-    global score1
-    global display
-    global state
-    display = " "
-    h = request.args.get('answer', '')
-    userinput = request.form.get('userinput')
+```def createtask():```
+    ```global score1```
+    ```global display```
+    ```global state```
+    ```display = " "```
+    ```h = request.args.get('answer', '')```
+    ```userinput = request.form.get('userinput')```
 
     if state:
         display = " "
@@ -82,7 +82,29 @@ def createtask():
 
 ##THEN PROVIDE A WRITTEN RESPONSE THAT DOES BOTH OF THE FOLLOWING:
 
-### III.
+### III. Describes in general what the identified procedure does and how it contributes to the overall functionality of the program
+The procedure identified is the python side of my project which takes the user input from the front end(which is the html side) when the user clicks submit, checks if the user's answer is correct in the backend(python), and accordingly returns an output on the front end which tells them if their answer was correct or not, and if it was incorrect, displays the correct answer. Their score is also updated accordingly. 
 
-### IV.
+### IV. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it
+First the front end takes a random question from the list and displays it, then the user enters an answer, and it is sent to the python, where it is checked to see if the answer was correct or not. If the answer was correct, it will tell the front end to display correct and this shows the user that the input they entered was correct and increase the score by one. However, if the answer the user entered was incorrect, the frontend will display "incorrect", followed by the correct answer, and the score will not change. Everytime the submit is clicked, the question changes, and the if statement is checked to see if the answer was correct or not. 
+
+## 3d. Provide a written response that does all three of the following:
+
+### I. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute. 
+### First call: 
+Example call is the question asking: "Who won the world series in 1988" and the user answers "Dodgers", and clicks the submit button, which would make a call to the backend
+### Second call: 
+Example call is the question asking: "Who won superbowl 50 " and the user answers "asdf", and clicks the submit button, which would make a call to the backend
+
+### II. Describes what condition(s) is being tested by each call to the procedure
+### Condition(s) tested by the first call: 
+In the first call, the python tests if the user input in this case "Dodgers" is correct for the question "Who won the world series in 1988". An if statement is used to make the comparison, and the result of the call is displayed below.
+### Condition(s) tested by the second call:
+In the second call, the python tests if the user input in this case "asdf" is correct for the question "Who won Superbowl 50". An if statement is used to make the comparison, and the result of the call is displayed below.
+
+### III. Identifies the result of each call
+### Result of the first call: 
+In call 1, the if statement is true, the user input is correct, so on the front end it displays "Correct" and the score increases by one. 
+### Result of the second call: 
+In call 2, the if statement is false, and user input is not correct, so on the front end it displays "Incorrect, the correct answer was Broncos" and the score stays the same.
 
