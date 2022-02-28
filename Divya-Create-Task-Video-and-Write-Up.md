@@ -1,4 +1,5 @@
-3a 
+[Link Video Indivisual ](https://www.loom.com/share/e0b618ab65b04c99ae80b5d3d56cf17d)
+3a
 
 (i) The hangman game is a great way to keep people from the ages of  6 to 86 engaged in learning new vocabulary words. The focus of this game is on guessing letters in order to figure out a word or phrase. A character gets "hanged" after a specified number of failed guesses. 
 (ii) The video shows the user clicking on the three different levels (easy,medium, and hard), and guesses letters for a word. When the incorrect letter is guessed, the message of “The word does not contain the letter _” pops up and when multiple letters are guessed at a time, the message of “one letter at a time” pops up. 
