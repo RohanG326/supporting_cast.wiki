@@ -28,7 +28,7 @@ random_value1 = questionList[rand.randint(0, len(questionList) - 1)]
 
 return render_template("createtask.html", randomvalue=random_value1, score1=score1, display=display)
 
-(On Front End-question being displayed in a h2 tag): {{ randomvalue.question }}
+(On Front End-question being displayed): `<h2 style="color:midnightblue">{{ randomvalue.question }}</h2>`
 
 ## THEN PROVIDE A WRITTEN RESPONSE THAT DOES ALL THREE OF THE FOLLOWING
 ### III, Identifies the name of the list being used in this response
@@ -46,11 +46,43 @@ If I didn't use the list, the program would have been much more different becaus
 ### Defines the procedure’s name and return type (if necessary)
 ### Contains and uses one or more parameters that have an effect on the functionality of the procedure
 ### Implements an algorithm that includes sequencing, selection, and iteration 
-hello
+def createtask():
+    global score1
+    global display
+    global state
+    display = " "
+    h = request.args.get('answer', '')
+    userinput = request.form.get('userinput')
+
+    if state:
+        display = " "
+    else:
+        if userinput == h:
+            score1 = score1 + 1
+            print("it works")
+            print(score1)
+            display = "Correct!"
+        else:
+            # questionList.remove(random_value1)
+            print("it doesnt work")
+            display = "Incorrect, the correct answer was: " + h
+
+    random_value1 = questionList[rand.randint(0, len(questionList) - 1)]
+    state = False
+    return render_template("createtask.html", randomvalue=random_value1, score1=score1, display=display)
+
 
 ### The second program code segment must show where yourstudent-developed procedure is being called in your program.
 
-hello
+`<form action="/ct/createtask/?answer={{ randomvalue.answer }}" method="POST" class="form" style = "position: relative; text-align: center;">`
+        `<h2 style="color:midnightblue">{{ randomvalue.question }}</h2>`
+        `<input type="text" placeholder="Enter Your Answer" name='userinput'>`
+        `<button type="submit">Submit</button>`
+    `</form>`
 
+##THEN PROVIDE A WRITTEN RESPONSE THAT DOES BOTH OF THE FOLLOWING:
 
+### III.
+
+### IV.
 
