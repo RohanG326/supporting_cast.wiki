@@ -14,7 +14,6 @@
             let guess = prompt("What is the capital of " + randomValue.question);"  
 3b. The name of the array was qarray, and a specific value within the array was called using randomValue. The data contained in the list are questions in a random question bank. The selected list manages complexity because the defined different questions as objects using a class and constructor method. The array's elements were the objects, and if an array wasnt used,you wouldn't have be able to get a random question from the bank, and the concept of the program would be lost.  
 3c.   
-function QNA() {
         let questions = parseInt(document.getElementById('number').value);
         for (let i = 0; i < questions; i++) {
             const randomValue = qarray[Math.floor(Math.random() * qarray.length)];
