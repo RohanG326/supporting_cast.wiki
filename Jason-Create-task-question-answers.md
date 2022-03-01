@@ -1,4 +1,4 @@
-3a. The overall purpose of this program was to cycle a random question based on how many questions a user wants and then display them on screen with a text box to answer. If you get the questions correct, then it updates your score based on how many you get correct.  When you put in the correct answer, it kept iterating for how many questions the user wanted, and then stopped once the desired amount was finished. After, it gave a prompt saying "well done" if they scored any points, and nothing if they were wrong. Also updated with a score counter.  
+3a. The  purpose of this program was to cycle a random question based on how many questions a user wants and then display them on screen with a text box to answer. If you get the questions correct, then it updates your score based on how many you get correct.  When you put in the correct answer, it keeps repeating for how many questions the user wanted, and then stops once the desired amount was finished.  
 3bi. 
 "   let question1 = new Trivia('Chile?', 'Santiago', 1);
     let question2 = new Trivia('France?', 'Paris', 1);
