@@ -5,6 +5,7 @@ With technology, the possibilities are endless for what we can do to improve edu
 ## Rohan
 
 ## Brian
+Technology can be used to improve education in a vast variety of ways. For example, technology allows people to create games that can make education more fun, especially for younger children. These types of educational games, such as spelling games or memorization games and foster the desire of young children to learn. Another practical application of technology to education has become evident during the Covid-19 pandemic. Technology allowed for school classes to be held online during the Covid-19 pandemic. In a time where the entire world was staying home to limit the spread of Covid-19, technology allowed for schooling and education to continue. Without technology, we likely would not have had a practical and safe way to continue school. Lastly, technology allows education to be spread to the far corners of the Earth. If it weren't for technology, some areas of the world would not have access to certain educational resources. However, the spread of technology allows people in remote places of the globe to access virtual classes or digital books. These are just a few of the many examples of how technology is helping to improve education all around the world.
 
 ## Divya
 
